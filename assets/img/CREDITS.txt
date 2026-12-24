@@ -1,13 +1,17 @@
 hero1: Office Graph — Matt Moloney — cc0 — https://stocksnap.io/photo/office-graph-3PLFDQQZ5M
 hero2: Safety Gear — The World is a Stage — cc0 — https://stocksnap.io/photo/safety-gear-ULWDJDM6GZ
-prac1: 170908-N-RF885-004 — CNE CNA C6F — pdm — https://www.flickr.com/photos/94966166@N02/37070340862
-class1: 260210-O-RD001-4653 — USDAgov — pdm — https://www.flickr.com/photos/41284017@N08/55142890015
 obj_helmet: Free construction workers helmet image — None — cc0 — https://www.rawpixel.com/image/5914234/image-white-background-public-domain-blue
 obj_kit: Fire extinguisher, emergency equipment — None — cc0 — https://www.rawpixel.com/image/6037938/photo-image-public-domain-red-free
 weld: Welder crafting metal sparks — None — cc0 — https://www.rawpixel.com/image/5969941/welder
 panel: Free electrical panel image — None — cc0 — https://www.rawpixel.com/image/5904900/photo-image-public-domain-line-free
 plan: Construction Blueprint — Burst — cc0 — https://stocksnap.io/photo/construction-blueprint-BZ4FJO6KZE
-n_hero, n_obj1: McCosh Hall Classroom — cogdogblog — cc0 — https://www.flickr.com/photos/37996646802@N01/2568091979
 n_class: Free public domain CC0 photo (classroom) — None — cc0 — https://www.rawpixel.com/image/5958524/free-public-domain-cc0-photo
 n_prac: Business Working — Startup Stock Photos — cc0 — https://stocksnap.io/photo/business-working-NCESTM3SB0
 n_obj2: Writing Drawing — Green Chameleon — cc0 — https://stocksnap.io/photo/writing-drawing-8Y0EDX4VP9
+class2: White Meeting — Breather — cc0 — https://stocksnap.io/photo/white-meeting-VJJSGB8SPK
+class3: White Room — Breather — cc0 — https://stocksnap.io/photo/white-room-R6IKX14LI3
+class4: Interior Design — Breather — cc0 — https://stocksnap.io/photo/interior-design-70ZAX0HRQQ
+aid1: CPR & AED Training — City of Greenville, North Carolina — pdm — https://www.flickr.com/photos/156869144@N02/52098542919
+aid2: CPR & AED Training — City of Greenville, North Carolina — pdm — https://www.flickr.com/photos/156869144@N02/52098809645
+aid3: Hand bandage — CC0-Photographers — cc0 — https://pxhere.com/en/photo/1048592
+aid4: 200606-N-BM428-0020 — U.S. Naval Forces Europe-Africa — pdm — https://www.flickr.com/photos/94966166@N02/49985359696
