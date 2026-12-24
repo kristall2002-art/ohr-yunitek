@@ -7,3 +7,7 @@ obj_kit: Fire extinguisher, emergency equipment — None — cc0 — https://www
 weld: Welder crafting metal sparks — None — cc0 — https://www.rawpixel.com/image/5969941/welder
 panel: Free electrical panel image — None — cc0 — https://www.rawpixel.com/image/5904900/photo-image-public-domain-line-free
 plan: Construction Blueprint — Burst — cc0 — https://stocksnap.io/photo/construction-blueprint-BZ4FJO6KZE
+n_hero, n_obj1: McCosh Hall Classroom — cogdogblog — cc0 — https://www.flickr.com/photos/37996646802@N01/2568091979
+n_class: Free public domain CC0 photo (classroom) — None — cc0 — https://www.rawpixel.com/image/5958524/free-public-domain-cc0-photo
+n_prac: Business Working — Startup Stock Photos — cc0 — https://stocksnap.io/photo/business-working-NCESTM3SB0
+n_obj2: Writing Drawing — Green Chameleon — cc0 — https://stocksnap.io/photo/writing-drawing-8Y0EDX4VP9
